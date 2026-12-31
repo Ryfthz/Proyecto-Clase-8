@@ -4,7 +4,7 @@ Análisis de calidad de datos y desempeño comercial de **Distribuidora Solmar**
 
 ## Contenido del repositorio
 - `Proyecto_Clase8_Solmar_Ana.docx`: Documento final con auditoría de la tabla, gráfica por región, resumen para dirección, separación de datos vs. suposiciones, verificación manual y anexo con la consulta a Gemini.
-- `AIF_C08_Proyecto_Material_Ventas_v1.xlsx`: Base de ventas analizada (opcional si decides incluirla).
+- `AIF_C08_Proyecto_Material_Ventas_v1.xlsx`: Base de ventas analizada
 
 ## Hallazgos principales
 - **Totales mensuales (sin el monto atípico `V-3151` por confirmar):** Julio **$707,500**, Agosto **$686,000**, Septiembre **$675,800**.
